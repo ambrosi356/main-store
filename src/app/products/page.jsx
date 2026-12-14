@@ -12,7 +12,7 @@ const ProductPage = async ({ params, searchParams }) => {
   // http://localhost:3000/api/products?category=${category}
 
   // სერვერის მხარეს fetching:
-  const products = await fetch(`https://code-it-project.vercel.app/api/products?category=${category}`);
+  const products = await fetch(`http://localhost:3000/api/products?category=${category}`);
   const parsedData = await products.json();
 
   // console.log(parsedData[0]);
@@ -21,7 +21,7 @@ const ProductPage = async ({ params, searchParams }) => {
   // const [products, setProducts] = useState(null);
 
   // const getData = async () => {
-  //   const data = await fetch("https://fakestoreapi.com/products");
+  //   const data = await fetch("http://localhost:3000/api/products");
   //   const parsedData = await data.json();
   //   setProducts(parsedData);
   // };

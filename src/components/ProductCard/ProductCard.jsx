@@ -30,4 +30,4 @@ const ProductCard = ({ title, id, imageUrl, price }) => {
   );
 };
 
-export default ProductCard;
+ export default ProductCard;

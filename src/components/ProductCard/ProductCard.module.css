@@ -3,13 +3,32 @@
   max-height: 355px;
   overflow: hidden;
   cursor: pointer;
+  border-style: solid;
+  border: 5px;
+  border-color: #000000;
+  background-color: #55728b;
+  border-radius: 50px;
 }
+
 
 .infoCont {
   display: flex;
   justify-content: space-between;
+  text-align: center;
+  font-size: 15px;
+  margin-left: 20px;
+  margin-bottom: 30px;
 }
 
 .productImage {
   object-fit: contain;
+}
+.productCard :hover{
+  transform: scale(1.1);
+  transition: all 0.3s ease-in-out;
+  height: 250px;
+  width: 300px;
+  cursor: pointer;
+  object-fit: contain;
+
 }
