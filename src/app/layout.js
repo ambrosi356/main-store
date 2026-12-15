@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "CodeIT",
-  description: "This is our first next.js project",
+  title: "Ultra Hub",
+  description: "ყოველთვის შენთან",
 };
 
 const linksArray = [

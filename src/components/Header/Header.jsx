@@ -6,7 +6,7 @@ function Header({ navigationData }) {
   return (
     <header className={styles.headerCont}>
       <Link href="/" className={`${styles.navItem} ${styles.logo}`}>
-        CodeIT
+       Ultra Hub
       </Link>
       <nav className={styles.navCont}>
         <ul className={styles.navList}>

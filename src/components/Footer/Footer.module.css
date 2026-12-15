@@ -2,14 +2,15 @@
   text-align: center;
   justify-content: space-around;
   flex-direction: row;
-
+  background-color:black ;
+  color: #f2f2f2;
 }
 .linkCont {
   display: flex;
   align-items: center;
   text-decoration: none;
   padding-bottom: 10px;
-  color: #000000;
+  color: #f2f2f2;
 }
 .navCont {
   display: flex;
