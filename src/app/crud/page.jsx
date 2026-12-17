@@ -11,9 +11,10 @@ const Crud = () => {
   const [id, setId] = useState("");
 
   const createProduct = async () => {
-    const response = await fetch("https://main-store-nu.vercel.app/products", {
+    const response = await fetch(`${process.env.API_BASE_URL}/api/products`, {
       method: "POST",
       body: JSON.stringify({ title, description, category, price, image, id }),
+      headers: {"Content-Type":"application/json"}
     });
 
     const finalResponseFromApi = await response.json();
@@ -21,7 +22,7 @@ const Crud = () => {
   };
 
   const updateProduct = async () => {
-    const response = await fetch("https://main-store-nu.vercel.app/products", {
+    const response = await fetch(`${process.env.API_BASE_URL}/api/products`, {
       method: "PUT",
       body: JSON.stringify({ id, title, description, category, price, image }),
     });
@@ -31,7 +32,7 @@ const Crud = () => {
   };
 
   const deleteProduct = async () => {
-    const response = await fetch(`https://main-store-nu.vercel.app/products?id=${id}`, {
+    const response = await fetch(`${process.env.API_BASE_URL}/api/products`, {
       method: "DELETE"
     });
 
